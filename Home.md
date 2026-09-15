@@ -17,4 +17,6 @@ ____________________________________
 ## You can find out about each of these and more on this Wiki.
 
 Additional useful information
+* [Kingdom Court](https://github.com/NyxDarkher/Court-K282/wiki);
+
 (---------In progress---------)
