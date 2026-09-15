@@ -1,0 +1,1 @@
+Welcome to the Total Battle Kingdom 282 Wiki
