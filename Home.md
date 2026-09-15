@@ -17,6 +17,6 @@ ____________________________________
 ## You can find out about each of these and more on this Wiki.
 
 Additional useful information
-* ⚖️ For court cases, ROE, and judges, visit the [Kingdom Court](https://github.com/NyxDarkher/Court-K282/wiki);
+>⚖️ For court cases, ROE, and judges, visit the [Kingdom Court](https://github.com/NyxDarkher/Court-K282/wiki);
 
 (---------In progress---------)
